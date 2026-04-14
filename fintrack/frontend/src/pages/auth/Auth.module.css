@@ -1,0 +1,39 @@
+/* Auth.module.css */
+.authPage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  padding: 20px;
+}
+.authCard {
+  background: var(--card);
+  border: 1px solid var(--border2);
+  border-radius: 20px;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+}
+.authLogo {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 24px;
+  letter-spacing: -0.5px;
+}
+.authLogo span { color: var(--accent); }
+.authTitle { font-size: 22px; font-weight: 600; margin-bottom: 6px; }
+.authSub { color: var(--text2); font-size: 13.5px; margin-bottom: 28px; }
+.authLink { color: var(--accent); text-decoration: none; font-weight: 500; }
+.authLink:hover { text-decoration: underline; }
+.authSwitch { text-align: center; color: var(--text2); font-size: 13.5px; margin-top: 20px; }
+.eyeBtn {
+  position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+  background: none; border: none; cursor: pointer; font-size: 14px;
+}
+.divider {
+  display: flex; align-items: center; gap: 12px;
+  color: var(--text3); font-size: 12px; margin: 20px 0;
+}
+.divider::before, .divider::after { content: ''; flex: 1; height: 1px; background: var(--border); }

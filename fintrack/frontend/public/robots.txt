@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Allow: /login
+Allow: /register
+Disallow: /dashboard
+Disallow: /expenses
+Disallow: /budget
+Disallow: /debt
+Disallow: /investments
+Disallow: /goals
+Disallow: /settings
+Disallow: /api/
+
+Sitemap: https://fintrack.app/sitemap.xml
